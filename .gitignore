@@ -1,7 +1,25 @@
+
+*.epub
+@'
+# Clés API (ne jamais publier)
 .env
 api_keys.json
+
+# Python
 __pycache__/
 *.pyc
-book translator/
+
+# Environnements virtuels
 .venv/
+venv/
+envs/
+
+# Livres
 *.epub
+
+# Système et éditeur
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+'@ | Set-Content .gitignore -Encoding ascii
